@@ -69,7 +69,7 @@ Developed an interactive dashboard to analyze the overall distribution of Netfli
 
 #### Movies View
 
-![Netflix Movies View](Dashboard_Screenshots/Task2_Movies.png)
+![Netflix Movies View](Dashboard_Screenshots/Task2_Screenshot/Interactive%20Movie%20view.png)
 
 #### TV Shows View
 
