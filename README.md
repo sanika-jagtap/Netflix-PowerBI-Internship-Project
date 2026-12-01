@@ -40,10 +40,6 @@ Prepared the Netflix dataset for analysis using Power Query.
 - Checked data quality and errors.
 - Prepared the dataset for visualization and analysis.
 
-### 📸 Data Preparation Screenshot
-
-![Data Preparation](Dashboard_Screenshots/Task1_screenshot/Applied%20steps.png)
-
 ---
 
 ## 📈 Task 2: Netflix Content Overview Dashboard
@@ -93,15 +89,16 @@ Analyzed Netflix content across countries and explored its global distribution.
 
 #### Global Content Insights
 
-![Global Content Insights](Dashboard_Screenshots/Task3_Global_Insights.png)
+![Global Content Insights](Dashboard_Screenshots/Task3_Screenshot/Global%20Content%20Overview%20Dashboard.png)
+
 
 #### Movies – Global Insights
 
-![Global Movies Insights](Dashboard_Screenshots/Task3_Movies.png)
+![Global Movies Insights](Dashboard_Screenshots/Task3_Screenshot/Global%20Map%20Movie%20Filter.png)
 
 #### TV Shows – Global Insights
 
-![Global TV Shows Insights](Dashboard_Screenshots/Task3_TV_Shows.png)
+![Global TV Shows Insights](Dashboard_Screenshots/Task3_Screenshot/Global%20Map%20TV&20Show%20Filter.png)
 
 ---
 
