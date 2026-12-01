@@ -94,11 +94,11 @@ Analyzed Netflix content across countries and explored its global distribution.
 
 #### Movies – Global Insights
 
-![Global Movies Insights](Dashboard_Screenshots/Task3_Screenshot/Global%20Map%20Movie%20Filter.png)
+![Global Movies Insights](Dashboard_Screenshots/Task3_Screenshot/Global%20Map%20Movies%20Filter.png)
 
 #### TV Shows – Global Insights
 
-![Global TV Shows Insights](Dashboard_Screenshots/Task3_Screenshot/Global%20Map%20TV&20Show%20Filter.png)
+![Global TV Shows Insights](Dashboard_Screenshots/Task3_Screenshot/Global%20Map%20TV&20Shows%20Filter.png)
 
 ---
 
@@ -118,15 +118,15 @@ Created a dashboard to explore Netflix content addition trends and content distr
 
 #### Content Growth & Trend Analysis
 
-![Content Growth Trends](Dashboard_Screenshots/Task4_Content_Trends.png)
+![Content Growth Trends](Dashboard_Screenshots/Task4_Screenshot/Content%20Growth%20Dashboard.png)
 
 #### Movies – Content Trends
 
-![Movies Content Trends](Dashboard_Screenshots/Task4_Movies.png)
+![Movies Content Trends](Dashboard_Screenshots/Task4_Screenshot/Growth%20Dashboard%20Movie%20Filter.png)
 
 #### TV Shows – Content Trends
 
-![TV Shows Content Trends](Dashboard_Screenshots/Task4_TV_Shows.png)
+![TV Shows Content Trends](Dashboard_Screenshots/Task4_Screenshot/Growth%20Dashboard%20TV%20Show%20Filter.png)
 
 ---
 
