@@ -65,7 +65,7 @@ Developed an interactive dashboard to analyze the overall distribution of Netfli
 
 #### Overall Content Overview
 
-![Netflix Content Overview](Dashboard_Screenshots/Task2_Screenshot/Task2_Overview.png)
+![Netflix Content Overview](Dashboard_Screenshots/Task2_Screenshot/Netflix%20content%20overview%20Dashboard.png)
 
 #### Movies View
 
@@ -73,7 +73,7 @@ Developed an interactive dashboard to analyze the overall distribution of Netfli
 
 #### TV Shows View
 
-![Netflix TV Shows View](Dashboard_Screenshots/Task2_TV_Shows.png)
+![Netflix TV Shows View](Dashboard_Screenshots/Task2_Screenshot/Interactive%20TV%20Shows%20View.png)
 
 ---
 
