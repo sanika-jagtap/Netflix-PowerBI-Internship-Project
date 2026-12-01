@@ -94,7 +94,7 @@ Analyzed Netflix content across countries and explored its global distribution.
 
 #### Movies – Global Insights
 
-![Global Movies Insights](Dashboard_Screenshots/Task3_Screenshot/Global%20Map-%20Movie%20Filter.png)
+![Global Movies Insights](Dashboard_Screenshots/Task3_Screenshot/Global%20Map%20—%20Movie%20Filter.png)
 
 #### TV Shows – Global Insights
 
