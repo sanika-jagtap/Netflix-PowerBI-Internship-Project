@@ -123,11 +123,11 @@ Created a dashboard to explore Netflix content addition trends and content distr
 
 #### Movies – Content Trends
 
-![Movies Content Trends](Dashboard_Screenshots/Task4_Screenshot/Growth%20Dashboard%20Movie%20Filter.png)
+![Movies Content Trends](Dashboard_Screenshots/Task4_Screenshot/Growth%20Dashboard%20—%20Movie%20Filter.png)
 
 #### TV Shows – Content Trends
 
-![TV Shows Content Trends](Dashboard_Screenshots/Task4_Screenshot/Growth%20Dashboard%20TV%20Show%20Filter.png)
+![TV Shows Content Trends](Dashboard_Screenshots/Task4_Screenshot/Growth%20Dashboard%20—%20TV%20Show%20Filter.png)
 
 ---
 
