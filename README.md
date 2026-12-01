@@ -98,7 +98,8 @@ Analyzed Netflix content across countries and explored its global distribution.
 
 #### TV Shows – Global Insights
 
-![Global TV Shows Insights](Dashboard_Screenshots/Task3_Screenshot/Global%20Map%20-%20TV%20Show%20Filter.png)
+![Global TV Shows Insights](Dashboard_Screenshots/Task3_Screenshot/Global%20Map%20—%20TV%20Show%20Filter.png
+)
 
 ---
 
