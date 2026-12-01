@@ -42,7 +42,7 @@ Prepared the Netflix dataset for analysis using Power Query.
 
 ### 📸 Data Preparation Screenshot
 
-![Data Preparation](Dashboard_Screenshots/Task1_screenshot/Applied steps.png)
+![Data Preparation](Dashboard_Screenshots/Task1_screenshot/Applied%20steps.png)
 
 ---
 
